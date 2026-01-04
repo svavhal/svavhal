@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Sandeep Vavhal<br>Senior Backend Engineer | Tech Lead | Distributed Systems<br>Backend-focused engineer with 12+ years of experience building scalable, reliable, and high-performance systems for product-driven companies.<br>Strong individual contributor with tech-lead experience, specializing in system design, cloud-native architecture, and backend engineering at scale.<br>I enjoy solving complex engineering problems, improving legacy systems, and designing architectures that scale with business growth.<br>📍 India | Targeting Senior / Lead / Staff Backend Engineer roles at top product companies
+👋 Hi, I’m Sandeep Vavhal<br>Senior Backend Engineer | Tech Lead | Distributed Systems<br>Backend-focused engineer with 12+ years of experience building scalable, reliable, and high-performance systems for product-driven companies.<br>Strong individual contributor with tech-lead experience, specializing in system design, cloud-native architecture, and backend engineering at scale.<br>I enjoy solving complex engineering problems, improving legacy systems, and designing architectures that scale with business growth.<br>📍 India |
 
 
 ## 🌐 Socials:
